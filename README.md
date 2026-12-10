@@ -1,6 +1,14 @@
 ![猫盾 Maodun 社交预览](assets/social-preview.png)
 
-# 猫盾 Maodun 6.0：Windows AI Agent 规范监视器
+# 猫盾 Maodun 6.0
+
+> **AI 在我的电脑上删了 831 个文件，其中 98 个我到现在都不知道是谁删的。**
+>
+> 猫盾只做一件事：**谁删的、几点删的、删了哪个路径，全留一条记录；删之前要经过我同意；删错了能还原。**
+
+**[先说一句你丢过什么文件 →](https://puhuiai.com.cn/m?s=github_readme)** ｜ **[下载 Windows 版 →](https://puhuiai.com.cn/go/maodun?s=github_readme)**
+
+<sub>Windows 10/11 · 免费 · 本地运行不联网 · 不是杀毒软件</sub>
 
 猫盾是一款面向 Windows 的 AI Agent 规范监视器。它帮助发现本机运行的 AI Agent、工作流与知识库，记录行为、管理授权，并对高风险操作执行分级处置。软件免费使用，闭源发布。
 
@@ -10,7 +18,7 @@
 
 ## 下载
 
-- [下载猫盾 6.0 安装包](https://github.com/puhuiai/maodun/releases/download/v6.0.0/maodun-setup-v6.0.0.exe)
+- [下载猫盾 6.0 安装包](https://puhuiai.com.cn/go/maodun?s=github_dl)
 - [查看全部 Releases](https://github.com/puhuiai/maodun/releases)
 - [产品中心](https://puhuiai.github.io/website/#maodun)
 
